@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/celestial_hatchet","variant":3,"earliestTime":1786989960,"latestTime":1786989960,"rows":[{"time":1786989960,"a":473000000,"b":null,"p":473000000,"v":1}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/celestial_hatchet","variant":3,"earliestTime":1786989960,"latestTime":1796180760,"rows":[{"time":1786989960,"a":473000000,"b":null,"p":473000000,"v":1},{"time":1796180760,"a":440000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
