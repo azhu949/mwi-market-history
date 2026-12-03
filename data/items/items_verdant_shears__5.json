@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/verdant_shears","variant":5,"earliestTime":1791295560,"latestTime":1791295560,"rows":[{"time":1791295560,"a":-1,"b":-1,"p":324000,"v":1}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/verdant_shears","variant":5,"earliestTime":1791295560,"latestTime":1796263560,"rows":[{"time":1791295560,"a":-1,"b":-1,"p":324000,"v":1},{"time":1796263560,"a":384000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
