@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/cursed_bow","variant":2,"earliestTime":1796263560,"latestTime":1796263560,"rows":[{"time":1796263560,"a":260000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/cursed_bow","variant":2,"earliestTime":1796263560,"latestTime":1796353560,"rows":[{"time":1796263560,"a":260000000,"b":-1,"p":null,"v":null},{"time":1796353560,"a":260000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
