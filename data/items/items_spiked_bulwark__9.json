@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/spiked_bulwark","variant":9,"earliestTime":1796389560,"latestTime":1796389560,"rows":[{"time":1796389560,"a":-1,"b":39200000,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/spiked_bulwark","variant":9,"earliestTime":1796389560,"latestTime":1796418360,"rows":[{"time":1796389560,"a":-1,"b":39200000,"p":null,"v":null},{"time":1796418360,"a":-1,"b":39200000,"p":null,"v":null}],"hourlyRetentionDays":60}
