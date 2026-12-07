@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/griffin_bulwark","variant":3,"earliestTime":1796580360,"latestTime":1796580360,"rows":[{"time":1796580360,"a":270000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/griffin_bulwark","variant":3,"earliestTime":1796580360,"latestTime":1796601960,"rows":[{"time":1796580360,"a":270000000,"b":-1,"p":null,"v":null},{"time":1796601960,"a":270000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
