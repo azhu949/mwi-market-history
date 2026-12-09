@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/cheese_needle","variant":4,"earliestTime":1796760360,"latestTime":1796760360,"rows":[{"time":1796760360,"a":102000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/cheese_needle","variant":4,"earliestTime":1796760360,"latestTime":1796792760,"rows":[{"time":1796760360,"a":102000,"b":-1,"p":null,"v":null},{"time":1796792760,"a":102000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
