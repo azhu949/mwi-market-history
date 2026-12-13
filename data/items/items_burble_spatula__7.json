@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/burble_spatula","variant":7,"earliestTime":1797120360,"latestTime":1797120360,"rows":[{"time":1797120360,"a":3540000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/burble_spatula","variant":7,"earliestTime":1797120360,"latestTime":1797167160,"rows":[{"time":1797120360,"a":3540000,"b":-1,"p":null,"v":null},{"time":1797167160,"a":3540000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
