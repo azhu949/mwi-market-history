@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/kraken_chaps","variant":14,"earliestTime":1797350760,"latestTime":1797350760,"rows":[{"time":1797350760,"a":4800000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/kraken_chaps","variant":14,"earliestTime":1797350760,"latestTime":1797404760,"rows":[{"time":1797350760,"a":4800000000,"b":-1,"p":null,"v":null},{"time":1797404760,"a":4800000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
