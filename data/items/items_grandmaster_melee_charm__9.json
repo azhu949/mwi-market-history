@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/grandmaster_melee_charm","variant":9,"earliestTime":1797779160,"latestTime":1797779160,"rows":[{"time":1797779160,"a":-1,"b":50000000,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/grandmaster_melee_charm","variant":9,"earliestTime":1797779160,"latestTime":1797793560,"rows":[{"time":1797779160,"a":-1,"b":50000000,"p":null,"v":null},{"time":1797793560,"a":-1,"b":50000000,"p":null,"v":null}],"hourlyRetentionDays":60}
