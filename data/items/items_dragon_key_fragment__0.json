@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/dragon_key_fragment","variant":0,"earliestTime":1798092360,"latestTime":1798092360,"rows":[{"time":1798092360,"a":6350000,"b":6325000,"p":6887299,"v":274}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/dragon_key_fragment","variant":0,"earliestTime":1798092360,"latestTime":1798121160,"rows":[{"time":1798092360,"a":6350000,"b":6325000,"p":6887299,"v":274},{"time":1798121160,"a":3600000,"b":3576000,"p":3659341,"v":389}],"hourlyRetentionDays":60}

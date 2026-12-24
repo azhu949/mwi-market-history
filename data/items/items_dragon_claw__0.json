@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/dragon_claw","variant":0,"earliestTime":1798092360,"latestTime":1798092360,"rows":[{"time":1798092360,"a":9000000,"b":8100000,"p":9528448,"v":58}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/dragon_claw","variant":0,"earliestTime":1798092360,"latestTime":1798121160,"rows":[{"time":1798092360,"a":9000000,"b":8100000,"p":9528448,"v":58},{"time":1798121160,"a":5920000,"b":3600000,"p":5920000,"v":18}],"hourlyRetentionDays":60}

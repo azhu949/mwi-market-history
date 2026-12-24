@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/gemini_sigil","variant":0,"earliestTime":1798092360,"latestTime":1798092360,"rows":[{"time":1798092360,"a":-1,"b":15000000,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/gemini_sigil","variant":0,"earliestTime":1798092360,"latestTime":1798121160,"rows":[{"time":1798092360,"a":-1,"b":15000000,"p":null,"v":null},{"time":1798121160,"a":40960000,"b":37920000,"p":41725714,"v":14}],"hourlyRetentionDays":60}

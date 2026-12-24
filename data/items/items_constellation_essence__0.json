@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/constellation_essence","variant":0,"earliestTime":1798092360,"latestTime":1798092360,"rows":[{"time":1798092360,"a":9440,"b":1904,"p":9720,"v":4}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/constellation_essence","variant":0,"earliestTime":1798092360,"latestTime":1798121160,"rows":[{"time":1798092360,"a":9440,"b":1904,"p":9720,"v":4},{"time":1798121160,"a":3432,"b":2192,"p":2712,"v":58936}],"hourlyRetentionDays":60}
