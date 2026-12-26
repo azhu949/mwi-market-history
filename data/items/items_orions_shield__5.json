@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/orions_shield","variant":5,"earliestTime":1798301160,"latestTime":1798301160,"rows":[{"time":1798301160,"a":290000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/orions_shield","variant":5,"earliestTime":1798301160,"latestTime":1798315560,"rows":[{"time":1798301160,"a":290000000,"b":-1,"p":null,"v":null},{"time":1798315560,"a":290000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
