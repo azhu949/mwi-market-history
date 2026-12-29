@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/gemini_gloves","variant":8,"earliestTime":1798491960,"latestTime":1798491960,"rows":[{"time":1798491960,"a":360000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/gemini_gloves","variant":8,"earliestTime":1798491960,"latestTime":1798513560,"rows":[{"time":1798491960,"a":360000000,"b":-1,"p":null,"v":null},{"time":1798513560,"a":360000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
