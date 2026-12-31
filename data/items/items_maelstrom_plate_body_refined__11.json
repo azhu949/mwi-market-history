@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/maelstrom_plate_body_refined","variant":11,"earliestTime":1798707960,"latestTime":1798707960,"rows":[{"time":1798707960,"a":795000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/maelstrom_plate_body_refined","variant":11,"earliestTime":1798707960,"latestTime":1798736760,"rows":[{"time":1798707960,"a":795000000,"b":-1,"p":null,"v":null},{"time":1798736760,"a":795000000,"b":-1,"p":null,"v":null}],"hourlyRetentionDays":60}
