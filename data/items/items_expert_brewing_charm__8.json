@@ -1,1 +1,1 @@
-{"version":1,"source":"official_marketplace_json","itemHrid":"/items/expert_brewing_charm","variant":8,"earliestTime":1798491960,"latestTime":1798491960,"rows":[{"time":1798491960,"a":-1,"b":300000000,"p":null,"v":null}],"hourlyRetentionDays":60}
+{"version":1,"source":"official_marketplace_json","itemHrid":"/items/expert_brewing_charm","variant":8,"earliestTime":1798491960,"latestTime":1798873560,"rows":[{"time":1798491960,"a":-1,"b":300000000,"p":null,"v":null},{"time":1798873560,"a":-1,"b":480000000,"p":null,"v":null}],"hourlyRetentionDays":60}
